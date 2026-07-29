@@ -51,7 +51,7 @@
     "@modelcontextprotocol/sdk": "^1.0.0",
     "bplist-creator": "^0.1.1",
     "bplist-parser": "^0.3.2",
-    "trash": "^9.0.0",
+    "trash": "^10.1.1",
     "zod": "^3.23.0"
   },
   "devDependencies": {
